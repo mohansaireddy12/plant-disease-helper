@@ -1,0 +1,3 @@
+{% extends "base.html" %}
+{% block title %}Model setup needed · Leafline{% endblock %}
+{% block content %}<section class="not-ready"><div class="not-ready-mark">↗</div><div class="eyebrow">ONE SETUP STEP LEFT</div><h1>Your model is not trained <em>yet.</em></h1><p>{{ message }}</p><img src="{{ photo }}" alt="Your selected plant photo"><a class="primary-button button-link" href="{{ url_for('index') }}">Back to the project guide <span class="button-arrow">↗</span></a></section>{% endblock %}

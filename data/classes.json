@@ -1,0 +1,21 @@
+[
+  {"class_id":"Tomato___Bacterial_spot","plant":"Tomato","condition":"Bacterial spot","healthy":false},
+  {"class_id":"Tomato___Early_blight","plant":"Tomato","condition":"Early blight","healthy":false},
+  {"class_id":"Tomato___Late_blight","plant":"Tomato","condition":"Late blight","healthy":false},
+  {"class_id":"Tomato___Leaf_Mold","plant":"Tomato","condition":"Leaf mold","healthy":false},
+  {"class_id":"Tomato___Septoria_leaf_spot","plant":"Tomato","condition":"Septoria leaf spot","healthy":false},
+  {"class_id":"Tomato___Spider_mites_Two_spotted_spider_mite","plant":"Tomato","condition":"Two-spotted spider mite damage","healthy":false},
+  {"class_id":"Tomato___Target_Spot","plant":"Tomato","condition":"Target spot","healthy":false},
+  {"class_id":"Tomato___Tomato_Yellow_Leaf_Curl_Virus","plant":"Tomato","condition":"Tomato yellow leaf curl virus","healthy":false},
+  {"class_id":"Tomato___Tomato_mosaic_virus","plant":"Tomato","condition":"Tomato mosaic virus","healthy":false},
+  {"class_id":"Tomato___healthy","plant":"Tomato","condition":"Healthy","healthy":true},
+  {"class_id":"Potato___Early_blight","plant":"Potato","condition":"Early blight","healthy":false},
+  {"class_id":"Potato___Late_blight","plant":"Potato","condition":"Late blight","healthy":false},
+  {"class_id":"Potato___healthy","plant":"Potato","condition":"Healthy","healthy":true},
+  {"class_id":"Pepper__bell___Bacterial_spot","plant":"Bell pepper","condition":"Bacterial spot","healthy":false},
+  {"class_id":"Pepper__bell___healthy","plant":"Bell pepper","condition":"Healthy","healthy":true},
+  {"class_id":"Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot","plant":"Corn","condition":"Gray leaf spot","healthy":false},
+  {"class_id":"Corn_(maize)___Common_rust_","plant":"Corn","condition":"Common rust","healthy":false},
+  {"class_id":"Corn_(maize)___Northern_Leaf_Blight","plant":"Corn","condition":"Northern leaf blight","healthy":false},
+  {"class_id":"Corn_(maize)___healthy","plant":"Corn","condition":"Healthy","healthy":true}
+]
